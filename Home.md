@@ -1,3 +1,3 @@
 # Home
 
-* [[NRP Communities]]
+* [[Catch-all Communities]]
