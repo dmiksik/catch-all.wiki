@@ -1,15 +1,19 @@
-## Overall Storage Space
-| info ||
-|---|---|
-| Number of records | 105 |
-| Average | 29.66 GB  (31,849,808,187 B) |
-| Median | 127.56 MB (133,756,273 B) |
-| Std. deviation | 97.04 GB |
-| 10th percentile | 975.44 KB (998,855 B) |
-| 25th Percentile | 5.75 MB (6,024,530 B) |
-| 50th Percentile | 127.56 MB (133,756,273 B) |
-| 75th Percentile | 5.65 GB (6,071,361,862 B) |
-| 90th Percentile | 73.51 GB (78,930,993,797 B) |
+## Record Size Statistics
+- **Records with size:** 114
+- **Total volume:** 3.28 TB (3,605,507,954,630 B)
+- **Mean:** 29.46 GB (31,627,262,760 B)
+- **Median:** 109.68 MB (115,004,947 B)
+- **Variance (sample):** 10,522,051,666,501,204,705,280 B^2
+- **Standard deviation (sample):** 95.53 GB
+
+### Selected percentiles
+| Percentile | Size | Bytes |
+|---:|---:|---:|
+| 10% | 480.16 KB | 491,684 |
+| 25% | 5.57 MB | 5,845,467 |
+| 50% | 109.68 MB | 115,004,947 |
+| 75% | 3.64 GB | 3,911,186,422 |
+| 90% | 74.68 GB | 80,182,064,215 |
 
 ## Top 10 Records
 
