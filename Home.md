@@ -1,1 +1,1 @@
-* [[Catch‐all-Communities-and-Records-Overview]]
+* [[Catch‐all-Communities-and-Records]]
